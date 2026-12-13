@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.12.12] - 2026-12-13
+
+- Version aligned across all ifdd-de repositories (26.12.12).
+- Version scheme in the texts: `YY.MM.XY` (before `YY.MM.N`).
+- The faker writes the unit of a quantity value as `qudt:hasUnit` (QUDT 3.5.4
+  defines no `qudt:unit`); the demo data change accordingly.
+
 ## [26.12.11] - 2026-12-11
 
 - Version aligned across all ifdd-de repositories (26.12.11).

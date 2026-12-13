@@ -36,7 +36,8 @@ Python 3.15 auf Linux x86_64 (das Image); sie lässt sich auch unter Python
 |---|---|---|
 | Version der Instanz | `{{ cookiecutter.ifdd_ct_version }}` | Template-Variable `ifdd_ct_version`; Paketversion, Image-Tag, `ifdd-ct --version` |
 
-Das Schema ist `YY.MM.N`.
+Das Schema ist `JJ.MM.XY`: X ist die Variante (0 Entwicklung/Demo, 1 erste
+prod-Variante, …), Y der Versuch; Releases vor 26.11.11 folgten `JJ.MM.N`.
 
 ## Tests
 

@@ -34,7 +34,9 @@ regenerate it with the command in its header (`uv pip compile ...`).
 |---|---|---|
 | version of the instance | `{{ cookiecutter.ifdd_ct_version }}` | template variable `ifdd_ct_version`; package version, image tag, `ifdd-ct --version` |
 
-The scheme is `YY.MM.N`.
+The scheme is `YY.MM.XY`: X is the variant (0 development/demo, 1 first
+production variant, …), Y the attempt; releases before 26.11.11 followed
+`YY.MM.N`.
 
 ## Tests
 
