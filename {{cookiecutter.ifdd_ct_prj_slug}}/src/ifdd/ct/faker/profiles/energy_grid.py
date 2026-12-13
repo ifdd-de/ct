@@ -65,7 +65,7 @@ def _quantity(g: Graph, value: int, unit: str) -> dict:
     return {
         "type": "qudt:QuantityValue",
         "qudt:numericValue": value,
-        "qudt:unit": {"@id": f"{g.settings.unit_url}/unit/{unit}"},
+        "qudt:hasUnit": {"@id": f"{g.settings.unit_url}/unit/{unit}"},
     }
 
 

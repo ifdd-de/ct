@@ -151,8 +151,8 @@ def test_rated_values_are_quantities_with_unit_iris(grid):
     for d in current(grid, DOMAINS[0]):
         voltage, current_ = d["ratedVoltage"], d["ratedCurrent"]
         assert voltage["type"] == "qudt:QuantityValue"
-        assert voltage["qudt:unit"] == {"@id": "https://unit.test/v1/unit/KiloV"}
-        assert current_["qudt:unit"] == {"@id": "https://unit.test/v1/unit/A"}
+        assert voltage["qudt:hasUnit"] == {"@id": "https://unit.test/v1/unit/KiloV"}
+        assert current_["qudt:hasUnit"] == {"@id": "https://unit.test/v1/unit/A"}
         assert isinstance(voltage["qudt:numericValue"], int)
 
 
