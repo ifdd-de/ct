@@ -1,5 +1,14 @@
 # Changelog
 
+## [26.12.14] - 2026-12-31
+
+- Version aligned across all ifdd-de repositories (26.12.14).
+- `ifdd_ct_version` 26.12.14.
+- CI: apt no longer reads the Microsoft packages of the runner image, which
+  sometimes answer 403; downloads are tried again.
+- `requirements.txt` of the image compiled again (cachetools 8, lxml 6.2,
+  SQLAlchemy 2.1.10, urllib3 2.8.1 and others).
+
 ## [26.12.13] - 2026-12-31
 
 - Version aligned across all ifdd-de repositories (26.12.13).
